@@ -1,0 +1,12 @@
+# This file records the segment order used by Manim.
+file 'file:/home/ovictorjo/Documents/MEMI/media/videos/cena/480p15/partial_movie_files/Roteiro/72221997fbd72bd4bed1d85212b774d45a19562bbec75d5dce4350a50c17fbd9.mp4'
+file 'file:/home/ovictorjo/Documents/MEMI/media/videos/cena/480p15/partial_movie_files/Roteiro/d6ff516cc90073a522537286332b09e586ecc505c80bbadf0d9f2eb7dd1017ff.mp4'
+file 'file:/home/ovictorjo/Documents/MEMI/media/videos/cena/480p15/partial_movie_files/Roteiro/9de3e67151ebf53e390dfb3eade1d14dbda6515ba65f72983afcb7d607738713.mp4'
+file 'file:/home/ovictorjo/Documents/MEMI/media/videos/cena/480p15/partial_movie_files/Roteiro/726b1fc22f2ed6fb68ee5276815cad58f5add76ef939d03ee461aa3b410bb831.mp4'
+file 'file:/home/ovictorjo/Documents/MEMI/media/videos/cena/480p15/partial_movie_files/Roteiro/27b4ca309a1e1b83bbeb15eb8c5669b3faef1d881aaac46078d9c5c7af7d1c9e.mp4'
+file 'file:/home/ovictorjo/Documents/MEMI/media/videos/cena/480p15/partial_movie_files/Roteiro/0cdf54def39d4c359873e5475a5d7f8666dbbb3b1eb87342d7ce28dfd4c1462e.mp4'
+file 'file:/home/ovictorjo/Documents/MEMI/media/videos/cena/480p15/partial_movie_files/Roteiro/03642028d282d776b657451740497bf81c7b09160a397f5ae693d6c9a4c89354.mp4'
+file 'file:/home/ovictorjo/Documents/MEMI/media/videos/cena/480p15/partial_movie_files/Roteiro/427ba748305aec77c6bb68645d3e8b4176bd830bdefeedccb0d5f53283ad9f40.mp4'
+file 'file:/home/ovictorjo/Documents/MEMI/media/videos/cena/480p15/partial_movie_files/Roteiro/cdf52cc8b1ac39a3aeeb74baffa520081ad831d8a48f2e9690220ab73aa35cf4.mp4'
+file 'file:/home/ovictorjo/Documents/MEMI/media/videos/cena/480p15/partial_movie_files/Roteiro/bc34e3433702c52f7f106581448edf53dd727e8b57a9af32aacead423b11145c.mp4'
+file 'file:/home/ovictorjo/Documents/MEMI/media/videos/cena/480p15/partial_movie_files/Roteiro/447d2843c1fc9b27b40b0da7ff5165b3d19a4c96fbb17447048cd6779c121f12.mp4'

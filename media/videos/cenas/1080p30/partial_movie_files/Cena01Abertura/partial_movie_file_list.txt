@@ -1,0 +1,12 @@
+# This file records the segment order used by Manim.
+file 'file:/home/ovictorjo/Documents/MEMI/media/videos/cenas/1080p30/partial_movie_files/Cena01Abertura/cfd76e8b8769fd6b2b5a711e8d1503a513cd56d77da4d678ee0ba6c5b120fcd7.mp4'
+file 'file:/home/ovictorjo/Documents/MEMI/media/videos/cenas/1080p30/partial_movie_files/Cena01Abertura/b0a25cb863726aaa5973870013a4bba29d9dea6533b4e49e0cd4eef0112cd9b0.mp4'
+file 'file:/home/ovictorjo/Documents/MEMI/media/videos/cenas/1080p30/partial_movie_files/Cena01Abertura/fcdfc96af96e7e675f1cfb2d8be9d0d32e657f1f74facc7aaa78b2ba1e933484.mp4'
+file 'file:/home/ovictorjo/Documents/MEMI/media/videos/cenas/1080p30/partial_movie_files/Cena01Abertura/04f5c26c13bbaa384b5fb378e83a8dd4649e732d19b1807e6642f46aaf9400db.mp4'
+file 'file:/home/ovictorjo/Documents/MEMI/media/videos/cenas/1080p30/partial_movie_files/Cena01Abertura/c0c540c516bce52145bb20c02742ac5d944e85110501f5455edc10bcd66f8b81.mp4'
+file 'file:/home/ovictorjo/Documents/MEMI/media/videos/cenas/1080p30/partial_movie_files/Cena01Abertura/b0798ef65d264cef0dc20898ddae110c0808e593036f2489e31f6a8102468301.mp4'
+file 'file:/home/ovictorjo/Documents/MEMI/media/videos/cenas/1080p30/partial_movie_files/Cena01Abertura/85755d4bab613c31b68a248bc995cdabec2bbddc365b8d68dd819b4554283efc.mp4'
+file 'file:/home/ovictorjo/Documents/MEMI/media/videos/cenas/1080p30/partial_movie_files/Cena01Abertura/b91200d232d05d18abeedb51cde145f49cbf86df4b1447588db1cfc411bf7b6f.mp4'
+file 'file:/home/ovictorjo/Documents/MEMI/media/videos/cenas/1080p30/partial_movie_files/Cena01Abertura/0b1ad4bfc9d0ddaa8a15bc031fd73ecf5ffd014ec0804687587e4fadbaa26b0d.mp4'
+file 'file:/home/ovictorjo/Documents/MEMI/media/videos/cenas/1080p30/partial_movie_files/Cena01Abertura/33c9468dd1a6a41c95e5a7cdd273cf95745f03c4d2a1ba5548057c788502964f.mp4'
+file 'file:/home/ovictorjo/Documents/MEMI/media/videos/cenas/1080p30/partial_movie_files/Cena01Abertura/ab6f29d7e8d864d802610b79deff7f043a72a27604fe82daef766b918479be3d.mp4'

@@ -1,0 +1,528 @@
+\documentclass[aspectratio=169,10pt]{beamer}
+
+\usetheme{Madrid}
+\usecolortheme{whale}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[portuguese]{babel}
+
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tikz}
+
+% ============================================================
+% 1. AJUSTES DE LAYOUT
+% ============================================================
+
+\setbeamersize{
+	text margin left=0.65cm,
+	text margin right=0.65cm
+}
+
+\setlength{\columnsep}{0.35cm}
+\setlength{\parskip}{3pt}
+
+\setbeamertemplate{itemize items}[circle]
+\setbeamertemplate{enumerate items}[default]
+\setbeamertemplate{bibliography item}[text]
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}[frame number]
+
+% ============================================================
+% 2. COMANDOS PERSONALIZADOS
+% ============================================================
+
+% CORREÇÃO: \sen não existe por padrão (gerava "Undefined control sequence")
+\DeclareMathOperator{\sen}{sen}
+
+\newcommand{\titulo}[1]{\textbf{#1}}
+\newcommand{\unidade}[1]{\,\mathrm{#1}}
+\newcommand{\destaque}[1]{\textbf{\textcolor{structure}{#1}}}
+
+% ============================================================
+% 3. INFORMAÇÕES DO DOCUMENTO
+% ============================================================
+
+\title[Modelagem Matemática: O Caso das Abelhas]
+{Modelagem Matemática na Educação Básica}
+
+\subtitle{
+	Plano de Ensino, Roteiro Audiovisual e Resolução
+	com o Exemplo das Abelhas
+}
+
+\author[Equipe de Autoria]{
+	Joao Victor\and
+	Joseph Silva \and
+	Lidia Santos \and
+	Marcos Maurício
+}
+
+\institute[Educação Básica]{
+	Graduandos em Matemática
+}
+
+\date{\today}
+
+% ============================================================
+% INÍCIO DA APRESENTAÇÃO
+% ============================================================
+
+\begin{document}
+	
+	% ------------------------------------------------------------
+	% SLIDE 1 — CAPA
+	% ------------------------------------------------------------
+	\begin{frame}
+		\titlepage
+	\end{frame}
+	
+	% ------------------------------------------------------------
+	% SLIDE 2 — FUNDAMENTAÇÃO TEÓRICA
+	% ------------------------------------------------------------
+	\begin{frame}{1. Fundamentação Teórica e Etapas da Modelagem}
+		
+		\begin{columns}[T,onlytextwidth]
+			
+			\begin{column}{0.55\textwidth}
+				
+				\titulo{Conceito de Modelagem e Modelação}
+				
+				\begin{itemize}
+					% CORREÇÃO: a citação agora corresponde às referências listadas
+					\item A \textbf{Modelagem Matemática}
+					estabelece uma ponte entre a situação real
+					e a linguagem formal
+					(Bassanezi, 2002; Biembengut, 1999).
+					
+					\smallskip
+					
+					\item Em cursos regulares com currículo fixo,
+					adota-se a \textbf{Modelação Matemática}.
+					
+					\smallskip
+					
+					\item Transforma temas do cotidiano em
+					investigação científica e reflexão
+					sociocrítica
+					(D'Ambrosio, 1991; Bean, 2001).
+				\end{itemize}
+				
+			\end{column}
+			
+			\begin{column}{0.43\textwidth}
+				
+				\begin{block}{As três etapas fundamentais}
+					
+					\small
+					
+					\textbf{1. Interação}
+					
+					Reconhecimento do problema e familiarização
+					com o tema.
+					
+					\smallskip
+					
+					\textbf{2. Matematização}
+					
+					Formulação de hipóteses, simplificação
+					e resolução formal.
+					
+					\smallskip
+					
+					\textbf{3. Modelo e validação}
+					
+					Interpretação da solução e avaliação
+					da adequabilidade na realidade.
+					
+				\end{block}
+				
+			\end{column}
+			
+		\end{columns}
+		
+	\end{frame}
+	
+	% ------------------------------------------------------------
+	% SLIDE 3 — ESFORÇO FÍSICO NA COLETA
+	% ------------------------------------------------------------
+	\begin{frame}{2. Exemplo 1: Esforço Físico na Coleta de Alimentos}
+		
+		\begin{columns}[T,onlytextwidth]
+			
+			\begin{column}{0.62\textwidth}
+				
+				\small
+				
+				\begin{itemize}
+					
+					\item \titulo{Situação real}
+					
+					Velocidade da abelha campeira de
+					aproximadamente $24\unidade{km/h}$,
+					consumindo $0{,}5\unidade{mg}$ de mel por km.
+					
+					\smallskip
+					
+					\item \titulo{Problematização}
+					
+					Para produzir $1\unidade{litro}$ de mel,
+					a colônia voa aproximadamente
+					$40.000\unidade{km}$.
+					
+					\smallskip
+					
+					\item \titulo{Cálculo proporcional}
+					
+				\end{itemize}
+				
+				\[
+				\begin{aligned}
+					0{,}5\unidade{mg} &\longrightarrow 1\unidade{km}\\
+					X &\longrightarrow 40.000\unidade{km}
+				\end{aligned}
+				\]
+				
+				\[
+				X=0{,}5\cdot 40.000
+				=20.000\unidade{mg}
+				=20\unidade{g}
+				\]
+				
+				\[
+				\frac{40.000}{1{,}5}
+				\approx 26.667
+				\]
+				
+				\footnotesize
+				Trechos de percurso de 1,5 km, considerando
+				a distância total informada.
+				
+			\end{column}
+			
+			\begin{column}{0.35\textwidth}
+				
+				\begin{block}{Mobilização curricular}
+					
+					\small
+					
+					\begin{itemize}
+						\item Razão e proporção
+						\item Regra de três simples
+						\item Ordens de grandeza
+						\item Conscientização ecológica
+					\end{itemize}
+					
+				\end{block}
+				
+				\begin{alertblock}{Aplicação}
+					
+					\small
+					
+					Relações entre Matemática,
+					Ciências da Natureza e
+					Educação Ambiental.
+					
+				\end{alertblock}
+				
+			\end{column}
+			
+		\end{columns}
+		
+	\end{frame}
+	
+	% ------------------------------------------------------------
+	% SLIDE 4 — DINÂMICA POPULACIONAL
+	% ------------------------------------------------------------
+	\begin{frame}[shrink=5]{3. Exemplo 2: Dinâmica Populacional $P(t)$ da Colmeia}
+		
+		\small
+		
+		\titulo{Hipóteses do modelo}
+		
+		População inicial de $10.000$ abelhas;
+		longevidade de $40$ dias;
+		período larval de $21$ dias;
+		postura da rainha de $2.000$ ovos/dia.
+		
+		% CORREÇÃO: o intervalo 41 <= t <= 60 e t >= 60 se sobrepunham em t = 60
+		\[
+		P(t)=
+		\begin{cases}
+			-250t+10.000, & 0\leq t<21 \\[5pt]
+			1.750t-30.000, & 21\leq t<41 \\[5pt]
+			2.000t-40.000, & 41\leq t<60 \\[5pt]
+			80.000, & t\geq 60
+		\end{cases}
+		\]
+		
+		\begin{columns}[T,onlytextwidth]
+			
+			\begin{column}{0.48\textwidth}
+				
+				\begin{block}{Interpretação dos intervalos}
+					
+					\footnotesize
+					
+					\begin{itemize}
+						\item $0\leq t<21$:
+						mortalidade diária de 250 abelhas.
+						
+						\item $21\leq t<41$:
+						início dos nascimentos,
+						com saldo de 1.750 abelhas/dia.
+						
+						\item $41\leq t<60$:
+						pleno crescimento populacional.
+						
+						\item $t\geq 60$:
+						equilíbrio populacional proposto.
+					\end{itemize}
+					
+				\end{block}
+				
+			\end{column}
+			
+			\begin{column}{0.49\textwidth}
+				
+				\begin{alertblock}{Significado geométrico}
+					
+					\footnotesize
+					
+					A taxa de variação média em cada intervalo é:
+					
+					\[
+					\frac{\Delta P}{\Delta t}
+					\]
+					
+					Para uma função linear, essa taxa corresponde
+					ao coeficiente angular da reta:
+					
+					\[
+					m=\tan(\alpha)
+					\]
+					
+					Assim, relacionamos a inclinação da reta
+					à dinâmica populacional.
+					
+				\end{alertblock}
+				
+			\end{column}
+			
+		\end{columns}
+		
+		\vspace{0.1cm}
+		
+		\scriptsize
+		\textit{Observação: as expressões fornecidas apresentam
+			descontinuidades nos pontos de transição (por exemplo,
+			em $t=21$: $4.750$ pela 1.ª expressão e $6.750$ pela 2.ª).
+			A continuidade deve ser verificada na validação do modelo.}
+		
+	\end{frame}
+	
+	% ------------------------------------------------------------
+	% SLIDE 5 — DANÇA DO REQUEBRADO E VETORES
+	% ------------------------------------------------------------
+	\begin{frame}{4. Exemplo 3: A Dança do Requebrado e Vetores}
+		
+		\begin{columns}[T,onlytextwidth]
+			
+			\begin{column}{0.48\textwidth}
+				
+				\titulo{Modelo empírico da distância}
+				
+				\small
+				
+				Ajuste linear entre a duração do circuito
+				($x$, em segundos por volta) e a distância
+				percorrida ($y$, em metros):
+				
+				\[
+				y=967{,}74x-1919{,}35
+				\]
+				
+				Para $x=3\unidade{s/volta}$:
+				
+				\[
+				y=967{,}74\cdot 3-1919{,}35
+				\]
+				
+				\[
+				\boxed{y\approx 983{,}87\unidade{m}}
+				\]
+				
+			\end{column}
+			
+			\begin{column}{0.49\textwidth}
+				
+				\titulo{Coordenadas polares e cartesianas}
+				
+				\small
+				
+				Considerando:
+				
+				\[
+				r=983{,}87\unidade{m}
+				\qquad
+				\theta=30^\circ
+				\]
+				
+				Com o ângulo medido a partir do eixo Sul:
+				
+				\[
+				y=r\,\sen(30^\circ)
+				\]
+				
+				\[
+				\boxed{y\approx 491{,}93\unidade{m}}
+				\]
+				
+				\[
+				x=r\cos(30^\circ)
+				\]
+				
+				\[
+				\boxed{x\approx 852{,}05\unidade{m}}
+				\]
+				
+			\end{column}
+			
+		\end{columns}
+		
+		\vspace{0.15cm}
+		
+		\begin{block}{Relação matemática}
+			
+			\centering
+			\small
+			
+			Transformação de coordenadas polares em cartesianas,
+			utilizando razões trigonométricas e decomposição vetorial.
+			
+		\end{block}
+		
+	\end{frame}
+	
+	% ------------------------------------------------------------
+	% SLIDE 6 — GEOMETRIA DO FAVO
+	% ------------------------------------------------------------
+	\begin{frame}{5. Geometria do Favo de Mel e Validação}
+		
+		\begin{columns}[T,onlytextwidth]
+			
+			\begin{column}{0.57\textwidth}
+				
+				\titulo{Problema geométrico}
+				
+				\small
+				
+				Por que os alvéolos do favo possuem formato
+				de \textbf{prisma hexagonal regular}?
+				
+				\smallskip
+				
+				\titulo{Otimização natural}
+				
+				O princípio do mínimo esforço e máximo
+				rendimento está relacionado à organização
+				geométrica dos alvéolos.
+				
+				\smallskip
+				
+				O hexágono regular pavimenta o plano e,
+				entre os polígonos regulares que permitem
+				essa pavimentação, apresenta uma relação
+				eficiente entre área e perímetro.
+				
+			\end{column}
+			
+			\begin{column}{0.40\textwidth}
+				
+				\begin{block}{Relações matemáticas}
+					
+					\small
+					
+					\begin{itemize}
+						\item Geometria plana
+						\item Polígonos regulares
+						\item Área e perímetro
+						\item Geometria espacial
+						\item Otimização
+					\end{itemize}
+					
+				\end{block}
+				
+			\end{column}
+			
+		\end{columns}
+		
+		\vspace{0.2cm}
+		
+		\begin{alertblock}{Fechamento da validação}
+			
+			\small
+			
+			A organização da colmeia permite discutir
+			a otimização do espaço, o aproveitamento
+			de materiais e a eficiência energética
+			na construção dos alvéolos.
+			
+		\end{alertblock}
+		
+	\end{frame}
+	
+	% ------------------------------------------------------------
+	% SLIDE 7 — REFERÊNCIAS BIBLIOGRÁFICAS
+	% ------------------------------------------------------------
+	\begin{frame}[allowframebreaks]{Referências Bibliográficas}
+		
+		\small
+		
+		\begin{thebibliography}{99}
+			
+			\bibitem{bassanezi2002}
+			BASSANEZI, R. C.
+			\textbf{Ensino-aprendizagem com Modelagem Matemática}.
+			São Paulo: Contexto, 2002.
+			
+			\bibitem{bean2001}
+			BEAN, D. O que é modelagem matemática?
+			\textbf{Educação Matemática em Revista},
+			v. 9, n. 8, p. 49--57, 2001.
+			
+			\bibitem{bessa2025}
+			BESSA, S. M.; OLIVEIRA, F. W. S.; PAULINO, O. F.
+			Modelagem matemática: um estudo sobre sua
+			incorporação na educação básica a partir dos
+			anais do SIPEM.
+			\textbf{Educação Matemática Pesquisa},
+			v. 27, n. 1, p. 124--154, 2025.
+			
+			\bibitem{biembengut1999}
+			BIEMBENGUT, M. S.
+			\textbf{Modelagem matemática \& implicações
+				no ensino e aprendizagem de matemática}.
+			Blumenau: FURB, 1999.
+			
+			\bibitem{dambrosio1991}
+			D'AMBROSIO, U. Matemática, ensino e educação:
+			uma proposta global.
+			\textbf{Temas \& Debates},
+			v. 1, n. 3, p. 1--16, 1991.
+			
+			\bibitem{exemplo_abelhas}
+			SANTOS, L. M. M.; BISOGNIN, V.
+			A matemática na vida das abelhas:
+			um exemplo prático de modelagem.
+			\textbf{Cadernos de Ensino},
+			p. 96--108, 2006.
+			
+		\end{thebibliography}
+		
+	\end{frame}
+	
+\end{document}

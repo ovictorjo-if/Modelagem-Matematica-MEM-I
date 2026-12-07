@@ -1,0 +1,8 @@
+file '/home/ovictorjo/Documents/MEMI/media/videos/cenas/1080p30/Cena01Abertura.mp4'
+file '/home/ovictorjo/Documents/MEMI/media/videos/cenas/1080p30/Cena02Introducao.mp4'
+file '/home/ovictorjo/Documents/MEMI/media/videos/cenas/1080p30/Cena03Esforco.mp4'
+file '/home/ovictorjo/Documents/MEMI/media/videos/cenas/1080p30/Cena04Populacao.mp4'
+file '/home/ovictorjo/Documents/MEMI/media/videos/cenas/1080p30/Cena05Requebrado.mp4'
+file '/home/ovictorjo/Documents/MEMI/media/videos/cenas/1080p30/Cena06Favo.mp4'
+file '/home/ovictorjo/Documents/MEMI/media/videos/cenas/1080p30/Cena07Sintese.mp4'
+file '/home/ovictorjo/Documents/MEMI/media/videos/cenas/1080p30/Cena08Creditos.mp4'
